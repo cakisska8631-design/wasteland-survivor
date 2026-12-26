@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "kw",
+  "version": "${version}",
+  "name": "황야의 생존자",
+  "description": "부위 부상, 종족, 세력, 마을, 영토 전쟁이 있는 황야 생존 모드",
+  "icon": "assets/kw/icon.png",
+  "environment": "*",
+  "entrypoints": { "main": ["kw.Mod"], "client": ["kw.Client"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21", "fabric-api": "*" }
+}
